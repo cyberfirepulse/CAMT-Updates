@@ -1,7 +1,7 @@
 {
   "schema": "CAMT.ModuleUpdateCatalog.1",
   "channel": "Beta",
-  "generated": "2026-10-22T06:58:41+00:00",
+  "generated": "2026-12-04T00:00:00+01:00",
   "repository": "https://github.com/cyberfirepulse/CAMT-Updates",
   "modules": [
     {
@@ -420,6 +420,19 @@
       "filename": "CAMT_Traceroute_Route_Visualizer_v1_3_3.camtmodule",
       "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/CAMT_Traceroute_Route_Visualizer_v1_3_3.camtmodule",
       "sha256": "4AA978535D3C4E39F89476C3E5184FB3E43AE3310CAED06BC905AFF2214C62EC"
+    },
+    {
+      "package_id": "camt.forensics.windows_event_log",
+      "name": "CAMT Windows Event Log Forensics",
+      "channel": "Beta",
+      "version": "2.1.0",
+      "category": "Forensics",
+      "description": "Technisch onderzoek van Windows-eventlogs: EVTX-import, analyse van eventparameters en dekking, USB/HID-classificatie en lokale live PnP-monitoring met uitgelegde en herstelbare auditconfiguratie.",
+      "download_url": "https://github.com/cyberfirepulse/CAMT-Updates/raw/main/modules/CAMT_Windows_Event_Log_Forensics_v2_1_0.camtmodule",
+      "sha256": "84411CB539B6F4E732F14A888D144381DBCC346A7ACD383C03E60E3EF098F190",
+      "filename": "CAMT_Windows_Event_Log_Forensics_v2_1_0.camtmodule",
+      "icon": "assets/module_icon.png",
+      "artwork": "assets/module_icon.png"
     }
   ],
   "signing": {
