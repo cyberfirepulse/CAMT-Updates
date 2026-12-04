@@ -1,7 +1,7 @@
 {
   "schema": "CAMT.ModuleUpdateCatalog.1",
   "channel": "Beta",
-  "generated": "2026-12-04T00:00:00+01:00",
+  "generated": "2026-12-04T16:15:33+01:00",
   "repository": "https://github.com/cyberfirepulse/CAMT-Updates",
   "modules": [
     {
@@ -431,6 +431,19 @@
       "download_url": "https://github.com/cyberfirepulse/CAMT-Updates/raw/main/modules/CAMT_Windows_Event_Log_Forensics_v2_1_0.camtmodule",
       "sha256": "84411CB539B6F4E732F14A888D144381DBCC346A7ACD383C03E60E3EF098F190",
       "filename": "CAMT_Windows_Event_Log_Forensics_v2_1_0.camtmodule",
+      "icon": "assets/module_icon.png",
+      "artwork": "assets/module_icon.png"
+    },
+    {
+      "package_id": "camt.forensics.bitcoin_transaction_tracing",
+      "name": "CAMT Bitcoin Transaction Tracing",
+      "channel": "Beta",
+      "version": "1.0.0",
+      "category": "Forensics",
+      "description": "Trace Bitcoin transaction outputs and spending transactions with source-linked evidence, analyst notes and explicit analytical limits.",
+      "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/CAMT_Bitcoin_Transaction_Tracing_v1_0_0.camtmodule",
+      "sha256": "16B553823A746E6C773C630C1C30179BA3432B02924F0F62B945CF2A21107410",
+      "filename": "CAMT_Bitcoin_Transaction_Tracing_v1_0_0.camtmodule",
       "icon": "assets/module_icon.png",
       "artwork": "assets/module_icon.png"
     }
