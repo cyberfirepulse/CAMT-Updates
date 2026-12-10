@@ -310,13 +310,13 @@
     {
       "package_id": "camt.mail.route_analyzer",
       "name": "E-mailroute Analyse",
-      "version": "1.7.1",
+      "version": "1.7.2",
       "channel": "Alpha",
       "category": "Forensics",
       "description": "Offline reconstructie van e-mailroutes, authenticatie en afleverheaders. Optionele IP-locaties via ipapi.co.",
-      "filename": "camt.mail.route_analyzer-1.7.1.camtmodule",
-      "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/alpha2/camt.mail.route_analyzer-1.7.1.camtmodule",
-      "sha256": "994b1fcd017f9060969647e4ff39836356b40076c19acc44f7795da7ee5acb7b"
+      "filename": "camt.mail.route_analyzer-1.7.2.camtmodule",
+      "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/alpha2/camt.mail.route_analyzer-1.7.2.camtmodule",
+      "sha256": "22cfc4c5004d3d88ab3bd6a46d53bbd9dc2ea6afefaec1c02dc33090cb22c250"
     },
     {
       "package_id": "camt.netmap.baseline_comparator",
