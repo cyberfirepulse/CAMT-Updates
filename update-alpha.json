@@ -1,0 +1,33 @@
+{
+  "schema": "CAMT.UpdateManifest.1",
+  "product": "CAMT",
+  "channel": "Alpha",
+  "version": "1.3.0 Alpha 2",
+  "build": "130A2-20261210",
+  "release_seq": 2,
+  "tag": "v1.3.0-alpha2",
+  "release_notes": "E-mailroute-analyse, uniforme moduletegels, Windows-schaling en geverifieerde Alpha-modules.",
+  "release_notes_url": "https://github.com/cyberfirepulse/CAMT-Updates/releases/tag/v1.3.0-alpha2",
+  "filename": "CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+  "download_url": "https://github.com/cyberfirepulse/CAMT-Updates/releases/download/v1.3.0-alpha2/CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+  "sha256": "44616607b3ec7d944f1eff46ddc4b591a4b43d8e22904919c09dacdf203aa453",
+  "core": {
+    "filename": "CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CAMT-Updates/releases/download/v1.3.0-alpha2/CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+    "sha256": "44616607b3ec7d944f1eff46ddc4b591a4b43d8e22904919c09dacdf203aa453"
+  },
+  "complete": {
+    "filename": "CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+    "download_url": "https://github.com/cyberfirepulse/CAMT-Updates/releases/download/v1.3.0-alpha2/CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+    "sha256": "44616607b3ec7d944f1eff46ddc4b591a4b43d8e22904919c09dacdf203aa453"
+  },
+  "platforms": {
+    "windows": {
+      "core": {
+        "filename": "CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+        "download_url": "https://github.com/cyberfirepulse/CAMT-Updates/releases/download/v1.3.0-alpha2/CAMT_Professional_Edition_1.3.0_Alpha2_Setup.exe",
+        "sha256": "44616607b3ec7d944f1eff46ddc4b591a4b43d8e22904919c09dacdf203aa453"
+      }
+    }
+  }
+}
