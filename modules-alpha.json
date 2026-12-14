@@ -310,13 +310,13 @@
     {
       "package_id": "camt.mail.route_analyzer",
       "name": "E-mailroute Analyse",
-      "version": "1.9.0",
+      "version": "1.9.1",
       "channel": "Alpha",
       "category": "Forensics",
-      "description": "Offline reconstructie van e-mailroutes, authenticatie en afleverheaders. Optionele IP-locaties via ipapi.co. Optionele mailserververificatie via DNS, RDAP en BGP met bronbewijs. RDAP-domeinregistratie en Google Maps voor openbare straatadressen van de domeinhouder. Afzenderbeoordeling met gekoppelde SMTP- en DMARC-bewijsregels en SHA-256.",
-      "filename": "camt.mail.route_analyzer-1.9.0.camtmodule",
-      "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/alpha2/camt.mail.route_analyzer-1.9.0.camtmodule",
-      "sha256": "6783add28379957ecee663d7ab1c77e8c472b7953fc36c0e41a5a806d98d2b0d"
+      "description": "Offline reconstructie van e-mailroutes, authenticatie en afleverheaders. Optionele IP-locaties via ipapi.co. Optionele mailserververificatie via DNS, RDAP en BGP met bronbewijs. RDAP-domeinregistratie en Google Maps voor openbare straatadressen van de domeinhouder. Afzenderbeoordeling met gekoppelde SMTP- en DMARC-bewijsregels en SHA-256. Overzicht van mailprotocollen, verbindings-IP per Received-stap en mogelijke SMTP-aanmelding.",
+      "filename": "camt.mail.route_analyzer-1.9.1.camtmodule",
+      "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/alpha2/camt.mail.route_analyzer-1.9.1.camtmodule",
+      "sha256": "18b379d93fc589e500ba32b62e2596ceb68e33e3cf3b3e20c5c72c1f2f7e260c"
     },
     {
       "package_id": "camt.netmap.baseline_comparator",
