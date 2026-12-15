@@ -28,6 +28,17 @@
                                                    "download_url":  "https://github.com/cyberfirepulse/CAMT-Updates/releases/download/v1.3.0-alpha3/CAMT_Professional_Edition_1.3.0_Alpha3_Setup.exe",
                                                    "sha256":  "57d3c8d8e9c4eda3ba2e618140a0da1abe001f2e1df3284c6c233c837b5228ec"
                                                }
-                                  }
+                                  },
+                      "linux":  {
+                                    "core":  {
+                                                 "platform":  "linux",
+                                                 "architecture":  "any",
+                                                 "package_type":  "linux-source-zip",
+                                                 "filename":  "CAMT_1_3_0_Alpha3_Linux_Source.zip",
+                                                 "installer":  "packaging/linux/install.sh",
+                                                 "download_url":  "https://github.com/cyberfirepulse/CAMT-Updates/releases/download/v1.3.0-alpha3/CAMT_1_3_0_Alpha3_Linux_Source.zip",
+                                                 "sha256":  "2c0098711193e8a93d920172e2c2f90cd37e4c5a98199ca8c9df1cc0ef607ab0"
+                                             }
+                                }
                   }
 }
