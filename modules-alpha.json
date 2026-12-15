@@ -478,6 +478,28 @@
       "filename": "camt.traffic.insight-1.3.2.camtmodule",
       "icon": "assets/module_icon.png",
       "artwork": "assets/module_icon.png"
+    },
+    {
+      "package_id": "camt.forensics.mobile_device_integrity",
+      "name": "CAMT Mobile Device Integrity & Forensics",
+      "channel": "Alpha",
+      "version": "1.0.0",
+      "category": "Forensics",
+      "description": "Android device-mode detection and read-only forensic triage through ADB, recovery, bootloader fastboot and fastbootd, with a mode-aware CLI catalog, reviewed OEM command execution, output hashing and case export.",
+      "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/alpha2/CAMT_Mobile_Device_Integrity_v1.0.0.camtmodule",
+      "sha256": "4bc48c4bd86466c28f28ddeec7bc438dceafe6f4245f3f2fe88b77a2e9056c46",
+      "filename": "CAMT_Mobile_Device_Integrity_v1.0.0.camtmodule"
+    },
+    {
+      "package_id": "camt.security.telemetry_readiness",
+      "name": "CAMT Telemetry Readiness & Hardening",
+      "channel": "Alpha",
+      "version": "1.0.0",
+      "category": "Security",
+      "description": "Scenario-based local Windows telemetry coverage assessment across seven investigation areas, recent event observations, selective audit/channel configuration, backup, verification and scoped rollback.",
+      "download_url": "https://raw.githubusercontent.com/cyberfirepulse/CAMT-Updates/main/modules/alpha2/CAMT_Telemetry_Readiness_v1.0.0.camtmodule",
+      "sha256": "a6ac4a12eb3e4745f9d459954d6c26ec8a7881eae3143be6991128945fb14c69",
+      "filename": "CAMT_Telemetry_Readiness_v1.0.0.camtmodule"
     }
   ]
 }
